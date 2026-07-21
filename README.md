@@ -1,57 +1,49 @@
-# 📝 Kobweb Blog
+# Kobweb DevConnect
 
-A **Full-Stack Technical Blogging Platform** built using the **Kobweb Framework (Kotlin Multiplatform)**.  
-It allows users to create, explore, and manage technical blogs under multiple categories — all with a clean, modern UI and seamless backend integration.    
+Kobweb DevConnect is a modern full-stack web application built with Kotlin Multiplatform, the Kobweb framework, Compose UI, and Ktor. It demonstrates how to build a polished, interactive web experience using Kotlin end to end, from the frontend interface to server-side APIs and data access.
 
----
+This project was designed to showcase a scalable, developer-friendly approach to building web applications with Kotlin while keeping the codebase maintainable and structured.
 
-## 🚀 Features
+## Features
 
-- 🧠 **Full-Stack Kotlin Multiplatform App** powered by **Kobweb**
-- 🗂️ Blog Categories: **Technology**, **Programming**, and **Design**
-- 🔍 Search functionality to find posts quickly
-- 👤 **User Authentication:** Sign In / Sign Up
-- ✍️ Create and manage blog posts with category tagging
-- 🧭 Smooth **page navigation** using Kobweb routing
-- 💾 **MongoDB integration** for data persistence
-- 🔗 REST-style **API integration** via Kobweb server module
-- 🪄 Responsive **Compose for Web UI** optimized for desktop and mobile
-- 🧰 Built with clean Kotlin architecture — easy to maintain and extend
+- Full-stack application architecture powered by Kotlin Multiplatform
+- Responsive and modern UI built with Compose for Web
+- Server-side API and routing with Ktor
+- Smooth navigation and page-based application flows
+- Content browsing, search, and profile-related experiences
+- Authentication and admin-oriented workflows for managing application content
+- MongoDB-backed persistence for application data
+- Clean, modular project structure suitable for expansion and maintenance
 
----
+## Tech Stack
 
-## ⚙️ Tech Stack
+- Kotlin Multiplatform
+- Kobweb Framework
+- Compose UI for Web
+- Ktor
+- MongoDB
+- Gradle with Kotlin DSL
+- Git and GitHub
 
-| Layer | Technology | Description |
-|-------|-------------|-------------|
-| **Language** | Kotlin Multiplatform | Shared codebase for frontend and backend |
-| **Framework** | [Kobweb](https://github.com/varabyte/kobweb) | Full-stack Kotlin web framework |
-| **Frontend** | Compose for Web | Reactive UI built with Kotlin |
-| **Backend** | Kobweb Server (Ktor-based) | Server-side API and routing |
-| **Database** | MongoDB | Stores users, blog posts, and metadata |
-| **Build System** | Gradle Kotlin DSL | For dependency management and builds |
-| **Authentication** | Custom (JWT or session-based) | User sign-in and registration |
-| **Version Control** | Git + GitHub | Source code and issue management |
-| **IDE** | IntelliJ IDEA / Android Studio | Recommended development environment |
+## How to Run Locally
 
----
+1. Make sure you have Java installed and the Kobweb CLI available on your system.
+2. Open a terminal in the project root.
+3. Navigate to the site module:
+   ```bash
+   cd site
+   ```
+4. Start the development server:
+   ```bash
+   kobweb run
+   ```
+5. Open your browser at:
+   ```text
+   http://localhost:8080
+   ```
 
-## 🎯 Purpose
+If you make changes to the project, the Kobweb development server will automatically detect and reload them during development.
 
-Kobweb Blog serves as a full-stack **technical blogging platform** built entirely with **Kotlin**.  
-It demonstrates how to develop scalable, maintainable web applications using the **Kobweb Framework**, integrating both frontend and backend logic seamlessly.
+## Project Goals
 
----
-
-## 🪄 Future Enhancements
-
-- 🗨️ Comment and Like system
-- 🌓 Dark / Light theme switcher
-- 📝 Markdown-based blog editor
-- ☁️ Deployment to cloud platforms (Vercel, Netlify, or Render)
-- 🔐 Role-based admin panel for post management
-
----
-
-⭐ **If you like this project, please give it a star!**  
-Your support helps in improving and adding new features 😊
+Kobweb DevConnect aims to provide a practical example of building a full-stack web application in Kotlin with a modern developer experience, strong type safety, and a clean architecture.
